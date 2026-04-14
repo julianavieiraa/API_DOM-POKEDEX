@@ -1,0 +1,98 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background: linear-gradient(to bottom, #6ab7f5, #ffffff);
+}
+
+main {
+    width: 460px;
+    height: 100%;
+    padding: 15px;
+    position: relative;
+}
+
+.pokedex {
+    width: 100%;
+    height: 100%;
+    max-height: 600px;
+}
+
+.pokemon__image {
+    position: absolute;
+    left: 47%;
+    bottom: 60%;
+    transform: translate(-50%, 0);
+    height: 15%;
+}
+
+.pokemon__data {
+    position: absolute;
+    font-weight: 600;
+    color: #aaa;
+    top: 46%;
+    right: 25%
+}
+
+.pokemon__name {
+    color: #3a444d;
+    text-transform: capitalize;
+}
+
+form {
+    position: absolute;
+    width: 65%;
+    top: 60%;
+    left: 13.5%
+}
+
+input {
+    width: 100%;
+    padding: 4%;
+    outline: none;
+    border-radius: 4px;
+    border: 2px solid #333;
+    border-radius: 4px;
+    font-weight: 600;
+    color: #3a444d;
+    box-shadow: -3px 4px 0 #888,
+        -5px 7px 0 #333;
+}
+
+.buttons {
+    position: absolute;
+    top: 70%;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 90%;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+/* Se o elemento pai tem 100% */
+
+button {
+   width: calc(30% - 10px);
+    padding: 4%;
+    border: 2px solid #000;
+    border-radius: 4px;
+    font-weight: 600;
+    color: #fff;
+    background: #444;
+    box-shadow: -3px 4px 0 #222,
+        -5px 7px 0 #000;
+}
+
+.button:active {
+    box-shadow: inset -4px 4px 0 #222;
+}
